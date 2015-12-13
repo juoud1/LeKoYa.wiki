@@ -6,5 +6,6 @@
 
 <h2>Portée du projet</h2>
 <p>LèKoYa sera une application web à part entière. Il n’interagira pas directement avec toute autre application des parties prenantes. Toute communication entre lui et ses utilisateurs (dispositifs y compris) se fera via des requêtes HTTP.</p> 
+<p>Les principales  fonctionnalités de ProdAgriviQ seront détaillées plus en profondeur dans un document spécifique à l’analyse des exigences logicielles (SRS).</p>
 
 
